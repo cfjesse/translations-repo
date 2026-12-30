@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "repository": "https://github.com/cfjesse/digibible-translations",
+  "description": "DigiBible open-license SQLite translation packs (English, Spanish, French, German, Haitian Creole, Italian, Portuguese, Korean, Chinese, Japanese, Hindi, Russian, Arabic).",
+  "packs": [
+    {
+      "id": "BSB",
+      "shortName": "BSB",
+      "name": "Berean Standard Bible",
+      "languageCode": "en",
+      "languageName": "English",
+      "license": "Public Domain / Open License",
+      "source": "github",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/BSB.db",
+      "sizeMb": 14.55
+    },
+    {
+      "id": "eng_asv",
+      "shortName": "ASV",
+      "name": "American Standard Version (1901)",
+      "languageCode": "en",
+      "languageName": "English",
+      "license": "Public Domain / Open License",
+      "source": "github",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_asv.db",
+      "sizeMb": 15.8
+    },
+    {
+      "id": "eng_dby",
+      "shortName": "DBY",
+      "name": "Darby Translation",
+      "languageCode": "en",
+      "languageName": "English",
+      "license": "Public Domain / Open License",
+      "source": "github",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_dby.db",
+      "sizeMb": 15.5
+    },
+    {
+      "id": "eng_gnv",
+      "shortName": "GNV",
+      "name": "Geneva Bible 1599",
+      "languageCode": "en",
+      "languageName": "English",
+      "license": "Public Domain / Open License",
+      "source": "github",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_gnv.db",
+      "sizeMb": 15.68
+    },
+    {
+      "id": "eng_kjv",
+      "shortName": "KJAV",
+      "name": "King James (Authorized) Version",
+      "languageCode": "en",
+      "languageName": "English",
+      "license": "Public Domain / Open License",
+      "source": "github",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_kjv.db",
+      "sizeMb": 15.79
+    },
+    {
+      "id": "eng_wbs",
+      "shortName": "NWB",
+      "name": "Noah Webster Bible",
+      "languageCode": "en",
+      "languageName": "English",
+      "license": "Public Domain / Open License",
+      "source": "github",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_wbs.db",
+      "sizeMb": 15.74
+    },
+    {
+      "id": "eng_web",
+      "shortName": "WEBC",
+      "name": "World English Bible Classic",
+      "languageCode": "en",
+      "languageName": "English",
+      "license": "Public Domain / Open License",
+      "source": "github",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_web.db",
+      "sizeMb": 17.57
+    },
+    {
+      "id": "spa_rvg",
+      "shortName": "RVG",
+      "name": "Reina-Valera Gómez (Español)",
+      "languageCode": "es",
+      "languageName": "Spanish",
+      "license": "Public Domain",
+      "source": "helloao",
+      "helloAoId": "spa_rvg",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "fra_lsg",
+      "shortName": "LSG",
+      "name": "Louis Segond 1910 (Français)",
+      "languageCode": "fr",
+      "languageName": "French",
+      "license": "Public Domain",
+      "source": "helloao",
+      "helloAoId": "fra_lsg",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "deu_luth1912",
+      "shortName": "LUT1912",
+      "name": "Luther 1912 (Deutsch)",
+      "languageCode": "de",
+      "languageName": "German",
+      "license": "Public Domain",
+      "source": "helloao",
+      "helloAoId": "deu_luth1912",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "hat_bka",
+      "shortName": "BKA",
+      "name": "Bib la an Kreyòl Ayisyen (Haitian Creole)",
+      "languageCode": "ht",
+      "languageName": "Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "source": "helloao",
+      "helloAoId": "hat_bka",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "ita_riveduta",
+      "shortName": "RIV1927",
+      "name": "Riveduta 1927 (Italiano)",
+      "languageCode": "it",
+      "languageName": "Italian",
+      "license": "Public Domain",
+      "source": "helloao",
+      "helloAoId": "ita_riveduta",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "por_blj",
+      "shortName": "BLJ",
+      "name": "Bíblia Livre (Português)",
+      "languageCode": "pt",
+      "languageName": "Portuguese",
+      "license": "CC0 / Public Domain",
+      "source": "helloao",
+      "helloAoId": "por_blj",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "kor_kor",
+      "shortName": "KOR",
+      "name": "한국어 성경 (Korean)",
+      "languageCode": "ko",
+      "languageName": "Korean",
+      "license": "Public Domain",
+      "source": "helloao",
+      "helloAoId": "kor_kor",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "cmn_cuv",
+      "shortName": "CUV",
+      "name": "和合本 (Chinese Union Version)",
+      "languageCode": "zh",
+      "languageName": "Chinese",
+      "license": "Public Domain",
+      "source": "helloao",
+      "helloAoId": "cmn_cuv",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "jpn_jlb",
+      "shortName": "JPN",
+      "name": "日本語聖書 (Japanese)",
+      "languageCode": "ja",
+      "languageName": "Japanese",
+      "license": "Open License",
+      "source": "helloao",
+      "helloAoId": "jpn_jlb",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "hin_irv",
+      "shortName": "IRV",
+      "name": "हिन्दी बाइबिल (Hindi IRV)",
+      "languageCode": "hi",
+      "languageName": "Hindi",
+      "license": "CC BY-SA 4.0",
+      "source": "helloao",
+      "helloAoId": "hin_irv",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "rus_syn",
+      "shortName": "SYN",
+      "name": "Синодальный перевод (Russian)",
+      "languageCode": "ru",
+      "languageName": "Russian",
+      "license": "Public Domain",
+      "source": "helloao",
+      "helloAoId": "rus_syn",
+      "sizeMb": 4.2
+    },
+    {
+      "id": "ara_svd",
+      "shortName": "SVD",
+      "name": "فانديك (Arabic Smith & Van Dyke)",
+      "languageCode": "ar",
+      "languageName": "Arabic",
+      "license": "Public Domain",
+      "source": "helloao",
+      "helloAoId": "ara_svd",
+      "sizeMb": 4.2
+    }
+  ]
+}
