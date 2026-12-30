@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "repository": "https://github.com/cfjesse/digibible-translations",
+  "repository": "https://github.com/cfjesse/translations-repo",
   "description": "DigiBible open-license SQLite translation packs (English, Spanish, French, German, Haitian Creole, Italian, Portuguese, Korean, Chinese, Japanese, Hindi, Russian, Arabic).",
   "packs": [
     {
@@ -11,7 +11,7 @@
       "languageName": "English",
       "license": "Public Domain / Open License",
       "source": "github",
-      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/BSB.db",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/translations-repo/main/packs/BSB.db",
       "sizeMb": 14.55
     },
     {
@@ -22,7 +22,7 @@
       "languageName": "English",
       "license": "Public Domain / Open License",
       "source": "github",
-      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_asv.db",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/translations-repo/main/packs/eng_asv.db",
       "sizeMb": 15.8
     },
     {
@@ -33,7 +33,7 @@
       "languageName": "English",
       "license": "Public Domain / Open License",
       "source": "github",
-      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_dby.db",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/translations-repo/main/packs/eng_dby.db",
       "sizeMb": 15.5
     },
     {
@@ -44,7 +44,7 @@
       "languageName": "English",
       "license": "Public Domain / Open License",
       "source": "github",
-      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_gnv.db",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/translations-repo/main/packs/eng_gnv.db",
       "sizeMb": 15.68
     },
     {
@@ -55,7 +55,7 @@
       "languageName": "English",
       "license": "Public Domain / Open License",
       "source": "github",
-      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_kjv.db",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/translations-repo/main/packs/eng_kjv.db",
       "sizeMb": 15.79
     },
     {
@@ -66,7 +66,7 @@
       "languageName": "English",
       "license": "Public Domain / Open License",
       "source": "github",
-      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_wbs.db",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/translations-repo/main/packs/eng_wbs.db",
       "sizeMb": 15.74
     },
     {
@@ -77,7 +77,7 @@
       "languageName": "English",
       "license": "Public Domain / Open License",
       "source": "github",
-      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/digibible-translations/main/packs/eng_web.db",
+      "downloadUrl": "https://raw.githubusercontent.com/cfjesse/translations-repo/main/packs/eng_web.db",
       "sizeMb": 17.57
     },
     {
